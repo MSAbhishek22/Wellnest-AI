@@ -8,6 +8,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Heart, Shield, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
 import Hero3D from "@/components/Hero3D";
+import WinnerPass from "@/components/winner-pass";
 
 export default function Auth() {
   const [, setLocation] = useLocation();
@@ -250,6 +251,9 @@ export default function Auth() {
           </Tabs>
         </Card>
       </motion.div>
+
+      {/* Presentation-only: the walk, the counts, the limits (no logic) */}
+      <WinnerPass />
     </div>
   );
 }
